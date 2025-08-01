@@ -1,0 +1,151 @@
+2025-07-29 23:04:31,100 - db_helper - INFO - fetch_expenses_for_date called with 2024/08/01
+2025-07-29 23:04:31,136 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-07-29 23:13:39,990 - name - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-07-29 23:15:45,825 - name - INFO - delete_expense called with 2024-08-29
+2025-07-29 23:15:45,839 - name - INFO - insert_expense called with date: 2024-08-29, amount: 10.5, category: Groceries, notes: Bought apples
+2025-07-29 23:15:45,849 - name - INFO - insert_expense called with date: 2024-08-29, amount: 5.0, category: Transport, notes: Bus ticket
+2025-07-30 23:05:15,416 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:06:03,593 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:11:59,096 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:13:54,014 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:14:50,193 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:16:59,781 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:17:18,206 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:19:50,853 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:24:59,874 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:26:53,622 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:27:17,993 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:27:57,353 - name - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-07-30 23:28:20,826 - name - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-07-30 23:28:27,442 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-30 23:28:32,631 - name - INFO - fetch_expenses_for_date called with 2024-08-14
+2025-07-30 23:28:58,158 - name - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-07-30 23:28:59,542 - name - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-07-30 23:34:33,216 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-30 23:34:42,288 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-30 23:36:03,288 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-30 23:36:05,372 - name - INFO - delete_expense called with 2024-08-07
+2025-07-30 23:36:05,383 - name - INFO - insert_expense called with date: 2024-08-07, amount: 20.0, category: Shopping, notes: Bought beer
+2025-07-30 23:36:05,403 - name - INFO - insert_expense called with date: 2024-08-07, amount: 10.0, category: Shopping, notes: Bought toothpase
+2025-07-30 23:36:05,417 - name - INFO - insert_expense called with date: 2024-08-07, amount: 25.0, category: Food, notes: Ate sushi
+2025-07-30 23:36:41,227 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-07-30 23:36:47,081 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-30 23:49:44,746 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-07-30 23:54:41,639 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-07-31 00:20:39,592 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:21:40,926 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:25:00,488 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:25:10,391 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:27:12,592 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:27:16,158 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:27:18,227 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-07-31 00:33:21,873 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:33:25,188 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:33:27,277 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-07-31 00:36:46,273 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:36:49,288 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:36:51,356 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-07-31 00:39:06,706 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:39:10,330 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:39:12,401 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-07-31 00:48:30,315 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:48:33,022 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:48:36,019 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-07-31 00:48:38,069 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 11:29:18,046 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:34:54,649 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:35:34,570 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:38:17,796 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-01 11:38:19,859 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:48:58,562 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-01 11:49:00,629 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:53:38,791 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-01 11:53:40,871 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:53:50,152 - name - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-08-01 11:53:52,256 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-05
+2025-08-01 11:53:54,337 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:56:03,723 - name - INFO - fetch_expenses_for_date called with 2024-10-01
+2025-08-01 11:56:05,822 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:57:26,133 - name - INFO - fetch_expenses_for_date called with 2024-10-01
+2025-08-01 11:57:28,223 - name - INFO - delete_expense called with 2024-10-01
+2025-08-01 11:57:28,273 - name - INFO - insert_expense called with date: 2024-10-01, amount: 40.0, category: Shopping, notes: Bought Mugs
+2025-08-01 11:57:28,704 - name - INFO - insert_expense called with date: 2024-10-01, amount: 177.0, category: Shopping, notes: Bought Apple Pencil
+2025-08-01 11:57:28,953 - name - INFO - insert_expense called with date: 2024-10-01, amount: 1227.0, category: Rent, notes: Paid Rent
+2025-08-01 11:57:29,205 - name - INFO - insert_expense called with date: 2024-10-01, amount: 20.0, category: Food, notes: Bought Groceries
+2025-08-01 11:57:31,404 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 11:57:52,855 - name - INFO - fetch_expenses_for_date called with 2024-10-01
+2025-08-01 11:57:54,106 - name - INFO - fetch_expenses_for_date called with 2024-10-01
+2025-08-01 11:57:56,181 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-10-01
+2025-08-01 11:57:58,263 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:15:50,874 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:15:52,962 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:16:48,740 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:16:50,823 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:16:52,906 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:41:15,130 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:41:17,221 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:41:22,248 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:41:24,332 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:41:26,926 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:42:00,256 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:42:02,343 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:42:04,479 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:42:36,628 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:42:38,721 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:42:42,523 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:42:44,644 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:42:46,776 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:43:57,423 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:43:59,535 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:44:03,040 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:44:05,133 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:44:07,348 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:44:46,189 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:44:48,286 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:44:58,645 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:45:00,728 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:45:02,893 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:45:53,405 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:45:55,469 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:45:58,804 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:46:00,878 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:46:02,976 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:47:27,494 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:47:29,567 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:47:34,097 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:47:36,204 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:47:38,375 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:48:31,676 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:48:33,745 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 12:48:37,290 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 12:48:39,401 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 12:48:41,540 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:06:20,160 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:06:22,207 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:06:28,572 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:06:30,662 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 13:06:32,779 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:08:47,013 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:08:49,102 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:09:28,660 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:09:30,723 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 13:09:32,815 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:10:14,597 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:10:16,647 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:13:26,216 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:13:28,300 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:15:22,864 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:15:24,947 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:20:05,994 - name - INFO - fetch_expenses_for_date called with 2024-08-07
+2025-08-01 13:20:08,093 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:20:23,413 - name - INFO - fetch_expenses_for_date called with 2024-10-02
+2025-08-01 13:20:25,518 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:21:58,534 - name - INFO - fetch_expenses_for_date called with 2024-10-02
+2025-08-01 13:22:00,628 - name - INFO - delete_expense called with 2024-10-02
+2025-08-01 13:22:00,645 - name - INFO - insert_expense called with date: 2024-10-02, amount: 20.0, category: Shopping, notes: Bought Stationery
+2025-08-01 13:22:00,659 - name - INFO - insert_expense called with date: 2024-10-02, amount: 40.0, category: Food, notes: Ate Sushi
+2025-08-01 13:22:00,671 - name - INFO - insert_expense called with date: 2024-10-02, amount: 30.0, category: Entertainment, notes: Watched a movie
+2025-08-01 13:22:02,740 - name - INFO - fetch_expense_summary_by_months
+2025-08-01 13:23:05,140 - name - INFO - fetch_expenses_for_date called with 2024-10-02
+2025-08-01 13:23:07,213 - name - INFO - fetch_expense_summary called with start: 2024-08-01, end: 2024-08-31
+2025-08-01 13:23:09,320 - name - INFO - fetch_expense_summary_by_months
